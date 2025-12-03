@@ -1,0 +1,13 @@
+id,name,price,description,image,weight,serves,category
+1,Chocolate Cake,599,Rich chocolate cake with smooth chocolate ganache,/static/images/cakeengaged.jpeg,1 kg,8,Chocolate Cakes
+2,vanilla pastry,60,,/static/images/pestry.jpeg,pastry,1 kg,pastry
+3, chocolate brownies,60,,/static/images/brownie1.jpeg,Brownie,1 kg,Brownie
+4,cake,500,,/static/images/cakefly.jpeg,marble,1 kg,Marble cake
+5,chocolate donut,80,,/static/images/donutimage2.jpeg,Donut,1 kg,Donut
+6,Vanilla Donut,80,,/static/images/donutimage3.jpeg,Donut,1 kg,Donut
+7,Donut,89,,/static/images/donutimage4.jpeg,Donut,1 kg,Donut
+8,cake,400,,/static/images/cakeplane.jpeg,cake,1 kg,cake
+9,cake,500,,/static/images/cake60.jpeg,cake,1 kg,Double layer cake
+10,browine,60,,/static/images/brownie.jpeg,Brownie,1 kg,Brownie
+11,browine,80,,/static/images/brownie2.jpeg,Brownie,1 kg,Brownie
+12,cake,400,,/static/images/cakebear.jpeg,cake,1 kg,cake

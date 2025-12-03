@@ -1,0 +1,84 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8d7da;
+    margin: 0;
+}
+
+/* Sidebar */
+nav {
+    width: 250px;
+    background-color: #d9534f;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+}
+
+nav h3 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.nav .nav-item {
+    margin: 10px 0;
+}
+
+.nav .nav-link {
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+.nav .nav-link:hover {
+    background-color: #c9302c;
+    border-radius: 5px;
+}
+
+/* Main Content */
+.container-fluid {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+h4 {
+    font-size: 24px;
+}
+
+.card {
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.card h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.text-success {
+    color: green;
+}
+
+.text-danger {
+    color: red;
+}
+
+.text-dark {
+    font-weight: bold;
+}
+
+canvas {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+}
